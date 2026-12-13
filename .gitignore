@@ -1,0 +1,11 @@
+build/
+__pycache__/
+/docs/nexus/
+*.dll
+*.exe
+*.zip
+*.obj
+*.pdb
+*.log
+*.bin
+.vs/
